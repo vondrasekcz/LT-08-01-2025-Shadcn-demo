@@ -1,7 +1,7 @@
-import { ComponentExample } from "@/components/component-example";
+import { ImageGenerationStudio } from "@/components/image-generation-studio";
 
 export function App() {
-return <ComponentExample />;
+  return <ImageGenerationStudio />;
 }
 
 export default App;
